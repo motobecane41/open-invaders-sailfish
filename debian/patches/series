@@ -1,0 +1,7 @@
+fix_ftbfs_gcc45.patch
+fix_pmask_amd64.patch
+format_security.patch
+gcc6.patch
+doc_directory_commented.patch
+collision-fix.patch
+word-size.patch

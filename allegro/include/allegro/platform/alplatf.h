@@ -1,0 +1,3 @@
+#define ALLEGRO_UNIX
+#define ALLEGRO_NO_ASM
+#define ALLEGRO_USE_C

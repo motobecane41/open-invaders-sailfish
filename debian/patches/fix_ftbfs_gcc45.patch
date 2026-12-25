@@ -1,0 +1,15 @@
+Description: Add missing include to fix build failure with GCC 4.5.
+Author: Siegfried-Angel Gevatter Pujals <rainct@ubuntu.com>
+Last-Update: 2010-12-04
+Index: open-invaders/src/init.cc
+===================================================================
+--- open-invaders.orig/src/init.cc
++++ open-invaders/src/init.cc
+@@ -33,6 +33,7 @@
+ #include "headers/init.h"
+ #include "headers/declare.h"
+ #include "headers/input.h"
++#include <sys/stat.h>
+ 
+ using namespace std;
+  

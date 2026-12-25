@@ -1,0 +1,2 @@
+debian/tmp/usr/bin/open-invaders usr/games
+debian/open-invaders.desktop usr/share/applications

@@ -1,0 +1,33 @@
+Description: Commented on line referring to documents.
+Author: Hugo Torres de Lima <hugotorres@protonmail.com>
+Last-Update: 2021-05-12
+Index: open-invaders/Makefile.am
+===================================================================
+--- open-invaders.orig/Makefile.am
++++ open-invaders/Makefile.am
+@@ -5,16 +5,16 @@ SUBDIRS = src \
+ 	headers\
+ 	data
+ 
+-open_invadersdocdir = ${prefix}/doc/open-invaders
+-open_invadersdoc_DATA = \
+-	README\
+-	COPYING\
+-	AUTHORS\
+-	ChangeLog\
+-	INSTALL\
+-	NEWS
++#open_invadersdocdir = ${prefix}/doc/open-invaders
++#open_invadersdoc_DATA = \
++#	README\
++#	COPYING\
++#	AUTHORS\
++#	ChangeLog\
++#	INSTALL\
++#	NEWS
+ 
+-EXTRA_DIST = $(open_invadersdoc_DATA)
++#EXTRA_DIST = $(open_invadersdoc_DATA)
+ 
+ # Copy all the spec files. Of cource, only one is actually used.
+ dist-hook:

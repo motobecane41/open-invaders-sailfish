@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Open Invaders
+Icon=open-invaders
+Exec=/usr/bin/open-invaders
+[X-Sailjail]
+OrganizationName=org.openinvaders
+ApplicationName=open-invaders
+Permissions=Audio
