@@ -1,6 +1,6 @@
 Name: open-invaders
 Version: 0.3
-Release: 3
+Release: 4
 License: GPLv2+ and Giftware and DUMB
 Summary: Open Invaders for Sailfish OS
 BuildRequires: pkgconfig(sdl2)
