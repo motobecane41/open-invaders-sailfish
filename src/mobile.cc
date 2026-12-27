@@ -27,12 +27,13 @@ void mobile_init()
 }
 void mobile_frame()
 {
+    pad.resize(renderer);
     static const mobile::Button buttons[]={
-        {.085f,.73f,.115f,0},{.915f,.73f,.115f,1},
-        {.085f,.18f,.077f,8},{.915f,.18f,.077f,5}};
+        {.085f,.81f,.09f,ARC_LEFT},{.915f,.81f,.09f,ARC_RIGHT},
+        {.085f,.34f,.067f,ARC_BACK},{.915f,.10f,.048f,ARC_PAUSE}};
     static const mobile::Button menu[]={
-        {.085f,.76f,.09f,0},{.915f,.76f,.09f,1},
-        {.085f,.25f,.095f,2},{.085f,.50f,.095f,3},{.915f,.42f,.12f,4}};
+        {.085f,.83f,.08f,ARC_LEFT},{.915f,.83f,.08f,ARC_RIGHT},
+        {.085f,.32f,.073f,ARC_UP},{.085f,.56f,.073f,ARC_DOWN},{.915f,.42f,.10f,ARC_OK}};
     const auto *controls=title_screen_active?menu:buttons;
     int count=title_screen_active?5:4;
     static bool active=true;
@@ -69,13 +70,13 @@ void mobile_frame()
     key[keysdefined[6]]=keys[SDL_SCANCODE_ESCAPE]||(!title_screen_active&&pad.down(2));
     mobile_audio();
     SDL_UpdateTexture(texture,nullptr,screen->line[0],screen->line[1]-screen->line[0]);
-    pad.draw(renderer,texture,800,600,controls,count,PACKAGE_DATA_DIR "/open-invaders/pad.bmp");
+    pad.draw(renderer,texture,800,600,controls,count);
     SDL_Delay(1);
 }
 void mobile_close()
 {
     destroy_bitmap(screen); screen=nullptr;
-    SDL_DestroyTexture(pad.labels); SDL_DestroyTexture(texture);
+    SDL_DestroyTexture(texture);
     SDL_DestroyRenderer(renderer); SDL_DestroyWindow(window); SDL_free(home);
     remove_sound(); SDL_Quit();
 }
